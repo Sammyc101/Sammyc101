@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on anything!
 - 📫 How to reach me via DM
 - 😄 Pronouns: she/her
-- ⚡ Fun fact: I was tryind to develop a new social media app
+- ⚡ Fun fact: I was trying to develop a new social media app
 
 <!---
 Sammyc101/Sammyc101 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
